@@ -1,5 +1,5 @@
 /* No BS AI Daily - offline cache, v1 (form POSTs bypass the worker) */
-var CACHE = "nbsai-daily-20261123";
+var CACHE = "nbsai-daily-20261130";
 var FILES = [
   "./",
   "./index.html",
