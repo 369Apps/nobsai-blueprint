@@ -11,90 +11,90 @@
    Never call readers "agents" in copy. */
 
 const MISSION_WEEKS = {
-"2026-11-23": [
-  {
-    "title": "Save your repeat replies in Gmail",
-    "tagline": "You write the same email again and again, the quote follow up, the thank you, the where to park note. Save each one once in Gmail and send it with two taps next time.",
-    "time": "5 min",
-    "steps": [
-      "On a computer or in desktop view, open Gmail, click the gear, click See all settings, click Advanced, and turn Templates on. On the phone app, you can use a saved template once it is made.",
-      "Write the email you send most, like a quote follow up, with blanks for the name and the price. Click the three dots in the draft, click Templates, and save it with a clear name like Quote follow up.",
-      "Start a new email, click the three dots, click Templates, and pick the one you just saved. Change the name and price, and send one real email with it tonight."
-    ],
-    "win": "The first time a full email you used to type from scratch is ready to send in two taps, with no line left out.",
-    "post": "*5-minute mission, Monday.*\n\nYou write the same email again and again. The quote follow up. The thank you. The note that says where to park. Each time you type it from scratch, and each time one small line gets left out.\n\nThe fix: save each repeat email once in Gmail, then send it with two taps.\n\nOpen Gmail settings, turn Templates on under Advanced. Write the email you send most, with blanks for the name and price. Click the three dots in the draft, click Templates, and save it as Quote follow up. Next time, open a new email, pick that template, fill the two blanks, and send.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
-  },
-  {
-    "title": "One shared album for every job photo",
-    "tagline": "Job photos sit on three phones and no one can find the one they need. One shared album puts every before and after shot in one place the whole crew can open.",
-    "time": "5 min",
-    "steps": [
-      "iPhone: open Photos, tap the plus or Albums, tap New Shared Album, and name it Job photos. Android: open Google Photos, tap Sharing, tap Create shared album, and use the same name.",
-      "Add the people on your crew who take job photos. They get a link or invite and can add their own shots to the same album.",
-      "Add five photos from your last job tonight, before shots first, then after shots. Now the next time a customer asks to see past work, one album has the proof."
-    ],
-    "win": "The first time a crew member finds a job photo you took, without calling you to ask where it is.",
-    "post": "*5-minute mission, Tuesday.*\n\nThe before photo is on your phone. The after photo is on your crew phone. The one the customer wants to see is on a phone that is not even here today.\n\nThe fix: one shared album that holds every job photo.\n\nOn iPhone, open Photos and make a New Shared Album named Job photos. On Android, open Google Photos, tap Sharing, and make a shared album with the same name. Add your crew, so they can add their shots too. Drop in five photos from your last job tonight, before shots first, then after shots.\n\nOne album, all the proof, no phone hunt.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
-  },
-  {
-    "title": "Star tomorrow's job in your maps app",
-    "tagline": "You type the same job address into maps while you are half awake and in a rush. Star it tonight and tomorrow it is one tap to directions.",
-    "time": "5 min",
-    "steps": [
-      "Open Google Maps or Apple Maps, search for tomorrow's first job address, and check the pin lands on the right house or shop, not the one next door.",
-      "Tap Save or Favorite and add it to a list named This week. Add a short note if the app lets you, like gate code or park in back, so the note rides with the pin.",
-      "Do the same for the rest of this week's jobs if you know them. Tomorrow, open the list, tap the first pin, and tap Directions. No typing while you rush."
-    ],
-    "win": "The first morning you tap one starred pin and directions start at once, with no typing and no wrong turn.",
-    "post": "*5-minute mission, Wednesday.*\n\nMorning rush. Coffee in one hand, keys in the other, and you are typing a long job address into maps with one thumb. One wrong digit and you are on the wrong street.\n\nThe fix: star tomorrow's job in your maps app tonight.\n\nSearch the address, check the pin is on the right place, then tap Save or Favorite and put it in a list named This week. Add a short note if you can, like park in back. Do it for the rest of this week's jobs too.\n\nTomorrow you just open the list, tap the pin, and tap Directions.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
-  },
-  {
-    "title": "Read a voice note instead of playing it",
-    "tagline": "A long voice note lands when you are in a loud shop or with a customer, so you can not play it. Turn on the text view and read it in silence.",
-    "time": "5 min",
-    "steps": [
-      "WhatsApp: open Settings, tap Chats, and turn on Voice message transcripts if your phone shows it. Pick your language once, then it is set.",
-      "Find a voice note someone already sent you. Press and hold it, or tap the small transcript icon on it, and wait a few seconds while the words show up under the note.",
-      "If your WhatsApp does not show transcripts yet, use your phone recorder or voice mail transcript view for the same job: open the note, read the text it made, and reply when you are free. Test it once tonight so you know where the words show up."
-    ],
-    "win": "The first time you read a long voice note in a loud room, in full silence, and reply without ever playing a sound.",
-    "post": "*5-minute mission, Thursday.*\n\nA two minute voice note lands. You are in a loud shop, or you are face to face with a customer. You can not play it, so it sits there, and the job inside it waits half a day.\n\nThe fix: read the voice note as text.\n\nIn WhatsApp, open Settings, tap Chats, and turn on Voice message transcripts. Pick your language once. Then press and hold a voice note you already got and tap the transcript choice, or tap the small icon on the note. The words show up under it in a few seconds.\n\nRead it in silence, reply when you are free. No sound, no wait.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
-  },
-  {
-    "title": "One price photo you can send in one tap",
-    "tagline": "Someone asks what you charge and you start typing prices in a long text. One clean price photo in a favorites album sends the whole list in one tap.",
-    "time": "5 min",
-    "steps": [
-      "Open your Notes app and write your top five services with their starting prices, short and plain, one line each. Read it once out loud to catch any price that is old.",
-      "Take a clean screenshot of that note, or write the same lines in a free card in your photos. Crop it so only the price lines show, with your business name at the top.",
-      "Save that picture in an album or favorites named Price list. Send it to yourself once to test it. Next time someone asks, you open that album and send that one photo."
-    ],
-    "win": "The first time someone asks your price and you send one clean photo in one tap, instead of typing the whole list again.",
-    "post": "*5-minute mission, Friday.*\n\nSomeone asks what you charge. You stop what you are doing and type out five prices in a long text. You miss one, you fix it, you send a second text. It looks messy and it eats your time.\n\nThe fix: one price photo you can send in one tap.\n\nWrite your top five services with starting prices in your Notes app, one short line each. Check each price is right. Screenshot it, crop it to just those lines with your business name on top, and save it in an album named Price list. Send it to yourself once to test it.\n\nNext ask, one tap, whole list, clean every time.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
-  },
-  {
-    "title": "Make a slow day call list in your favorites",
-    "tagline": "A slow day hits and you know you should call past customers, but you stare at a huge contact list and call no one. A short favorites list makes the first call easy.",
-    "time": "5 min",
-    "steps": [
-      "Think of ten past customers who liked your work and have not heard from you in a while. Search each name in Contacts, one by one.",
-      "Star or favorite each of those ten. On iPhone, open the contact and tap Add to Favorites. On Android, open the contact and tap the star at the top.",
-      "Open your Favorites list and check all ten are there, in one short clean list. On the next slow day, you start at the top and make one call. No hunt, no big list."
-    ],
-    "win": "The first slow day where you open one short list and make the first call in under a minute, instead of scrolling and giving up.",
-    "post": "*5-minute mission, Saturday.*\n\nA slow day hits. You know past customers are the best place to find work. Then you open your contacts, see a huge list, and you call no one. The day just slips by.\n\nThe fix: make a short call list in your favorites, before the slow day comes.\n\nPick ten past customers who liked your work. Search each name, open the contact, and star it or add it to Favorites. Do all ten tonight. Check the Favorites list shows just those ten names.\n\nNext slow day, open that list, start at the top, make one call. That is the whole plan.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
-  },
-  {
-    "title": "The Sunday setup sweep",
-    "tagline": "The weekly boss mission. Five minutes to test every small setup from this week, so Monday starts fast with no typing, no hunting, and no missed words.",
-    "time": "5 min",
-    "steps": [
-      "The send test: open Gmail and send one email with your saved template, changing just the name. Open your Price list album and send that price photo to yourself. Check both look clean on your phone.",
-      "The find test: open your shared Job photos album and find one before and one after shot in under ten seconds. Open your maps list named This week, tap Monday's first job, and check Directions opens to the right place.",
-      "The read and call test: open a voice note and read its transcript text with the sound off. Open your Favorites call list and check ten names are there. Fix the one thing that failed tonight, and leave the rest alone."
-    ],
-    "win": "A Monday where your repeat email sends in two taps, your job photos and prices sit in one tap each, your first job is one tap to directions, and a slow day has a call list ready to go.",
-    "post": "*5-minute mission, Sunday. Boss level.*\n\nThis week you saved your repeat replies in Gmail, made one shared album for job photos, starred this week's jobs in maps, learned to read voice notes as text, made one price photo you can send in one tap, and built a slow day call list in your favorites. Tonight, test it all in one clean pass.\n\nThe check: send one email with your template. Send your price photo to yourself. Find one before and one after shot in your shared album. Tap Monday's job in maps and check Directions opens right. Read one voice note as text with the sound off. Open your favorites and count ten call names.\n\nFix the one thing that failed. Leave the rest alone. Five minutes, and Monday starts fast.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nRun the setup sweep tonight, message me directly what it found."
-  }
-]
+  "2026-11-30": [
+    {
+      "title": "Type three letters, get your full booking link",
+      "tagline": "You hunt for your booking link in old texts every time someone asks. Make a short code on your keyboard, type three letters, and the full link shows up.",
+      "time": "5 min",
+      "steps": [
+        "Copy your booking link from your booking page or from the last text where you sent it. Check it opens the right page once.",
+        "iPhone: open Settings, tap General, tap Keyboard, tap Text Replacement, tap the plus, paste the link as the phrase, and set the shortcut as bkl. Android: open Settings, search for Personal dictionary or Text shortcuts in your keyboard settings, and add the same link with the shortcut bkl.",
+        "Open any text, type bkl, and tap the link that pops up. Send that test text to yourself and tap the link to be sure it works."
+      ],
+      "win": "The first time you type three letters and your full booking link is ready to send, with no hunt through old texts.",
+      "post": "*5-minute mission, Monday.*\n\nSomeone asks how to book. You know the link is in some old text, so you scroll and scroll while they wait. Half the time you give up and just say call me.\n\nThe fix: make three letters type the whole link for you.\n\nCopy your booking link and check it opens right. On iPhone, open Settings, tap General, tap Keyboard, tap Text Replacement, tap the plus, paste the link, and set the shortcut as bkl. On Android, add the same link in your keyboard text shortcuts as bkl. Now open a text, type bkl, and tap the link that pops up.\n\nThree letters, whole link, sent in seconds.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+    },
+    {
+      "title": "Lock your key shop papers in one phone note",
+      "tagline": "Your license, your lease page, and your tax ID sit in three places, and none of them is your phone when you need one fast. One locked note keeps them safe in one spot.",
+      "time": "5 min",
+      "steps": [
+        "Open your Notes app and make a new note named Shop papers. Take a clear photo of your main license and your tax ID page and add both to that note, one photo per page.",
+        "Lock the note. iPhone: tap the three dots in the note and tap Lock. Android: use your notes app lock or move the photos to the locked folder your phone offers. Use the same code you use for your phone, so you do not forget it.",
+        "Open the locked note once with your code to test it, then close it. Next time a bank, a landlord, or a new supplier asks for a paper, you open one note and send the photo."
+      ],
+      "win": "The first time someone asks for a shop paper and you send it from one locked note in under a minute, instead of driving back to look for it.",
+      "post": "*5-minute mission, Tuesday.*\n\nA bank asks for your license. A landlord asks for your tax page. The papers are at the shop, at home, or in a drawer you can not name. The whole day stalls for one photo.\n\nThe fix: keep your key shop papers in one locked note on your phone.\n\nOpen Notes and make a note named Shop papers. Add a clear photo of your main license and your tax ID page, one photo per page. Lock the note with the same code you use for your phone. Open it once to test the lock, then close it.\n\nOne note, locked safe, ready the day someone asks.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+    },
+    {
+      "title": "Put today's jobs on your home screen",
+      "tagline": "You open your calendar app five times a day just to see what is next. A home screen widget shows today's jobs at a glance, with no app to open.",
+      "time": "5 min",
+      "steps": [
+        "Press and hold an empty spot on your home screen until the icons shake or the Widgets choice shows up. Tap Widgets and find the Calendar widget.",
+        "Pick the widget that shows today's list, not the full month view. Place it on your first home screen, near the top, where your eyes land first.",
+        "Check it shows today's jobs with times. If a job is missing, open that job in your calendar and fix its date once. From now on, one glance shows your day."
+      ],
+      "win": "The first morning you see your whole day on your home screen with one glance, and never open the calendar app just to check what is next.",
+      "post": "*5-minute mission, Wednesday.*\n\nYou open your calendar app again and again all day. What is next. What time. Where. Each check takes a minute and breaks your flow on the job you are on.\n\nThe fix: put today's jobs right on your home screen.\n\nPress and hold an empty spot on your home screen, tap Widgets, and add the Calendar widget that shows today's list. Put it at the top of your first screen. Check it shows today's jobs with times, and fix the date on any job that is missing.\n\nNow your day is one glance, no app, no taps.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+    },
+    {
+      "title": "Fix your shop hours where customers look first",
+      "tagline": "Your real hours changed, but the hours on Google and Apple Maps did not. Customers show up to a locked door and think you closed for good.",
+      "time": "5 min",
+      "steps": [
+        "Search your shop name in Google Maps and in Apple Maps, the way a new customer would. Read the hours each one shows, day by day.",
+        "If a day is wrong, open your Google Business listing or your Apple Maps listing from the result and edit that day to your real hours. Start with today and the weekend, the days most people check.",
+        "Save the change, then search your shop name one more time and read the hours again. Take a screenshot of the right hours so you have proof of what it should say."
+      ],
+      "win": "The first time a new customer says they found you by your hours online, and the hours they saw were the true ones.",
+      "post": "*5-minute mission, Thursday.*\n\nYour hours changed weeks ago. The sign on your door is right. But Google and Apple Maps still show the old hours, so a new customer drives over, finds a locked door, and never comes back.\n\nThe fix: check and fix your hours where customers look first.\n\nSearch your shop name in Google Maps and Apple Maps, like a new customer. Read the hours day by day. If a day is wrong, open your listing from that result and fix it, starting with today and the weekend. Save it, search again, and check the new hours show up.\n\nFive minutes now saves a lost customer later.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+    },
+    {
+      "title": "Save one short hello video for new customers",
+      "tagline": "A new customer texts and gets a cold short reply, so they are not sure you are real or friendly. One short hello video, saved once, makes every first reply warm.",
+      "time": "5 min",
+      "steps": [
+        "Stand in your shop in good light, hold your phone at eye level, and record 20 to 30 seconds: your name, your shop name, what you do best, and one line that says thanks for reaching out, I will take good care of you.",
+        "Watch it once. If you can hear your words clear and see your face well, keep it. If not, record it one more time and keep the better one. Do not do more than two takes.",
+        "Save that video to a favorites album named Hello video. Send it to yourself once to test it. Next time a new customer texts, send that video first, then your normal reply."
+      ],
+      "win": "The first time a new customer replies that it was nice to see your face, before they have even walked in.",
+      "post": "*5-minute mission, Friday.*\n\nA new customer texts your shop. They get back a short cold line of text. They can not tell if you are real, if you are kind, or if you even want the work. So they text the next shop too.\n\nThe fix: save one short hello video, once, and send it to every new customer.\n\nStand in your shop in good light and record 20 to 30 seconds. Say your name, your shop name, what you do best, and thanks for reaching out. Watch it once, keep the best of two takes, and save it in a favorites album named Hello video. Send it to yourself to test it.\n\nNext new text, send the video first. A real face beats a cold line.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+    },
+    {
+      "title": "One shop contact card you can text in one tap",
+      "tagline": "You type your shop name, number, and address in bits across three texts. One saved contact card sends all of it clean in one tap.",
+      "time": "5 min",
+      "steps": [
+        "Open Contacts and make a new contact for your shop: shop name, the shop phone number customers should call, the full shop address, and your booking or shop web link in the web field.",
+        "Check each line once, call the number from the card to be sure it rings the right phone, and tap the address to be sure maps opens the right place.",
+        "Open a text, tap the plus or attach choice, pick Contact, and send that shop card to yourself. Now it sits in your texts, ready to forward to any customer in one tap."
+      ],
+      "win": "The first time a customer saves your whole shop card from one text, with the right number and the right address, and no digit typed wrong.",
+      "post": "*5-minute mission, Saturday.*\n\nSomeone asks for your number and address. You send the number in one text, the address in the next, and you type one digit wrong. They call the wrong place or drive to the wrong street.\n\nThe fix: one shop contact card you can text in one tap.\n\nOpen Contacts and make a contact for your shop with the name, the right phone number, the full address, and your shop link. Test it: call the number from the card and tap the address to check maps. Then send that card to yourself in a text so it is ready to forward.\n\nOne tap, all of it, right every time.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+    },
+    {
+      "title": "The Sunday launch check",
+      "tagline": "The weekly boss mission. Five minutes to test every small setup from this week, so Monday starts with your link, your papers, your day, and your face all ready in one tap each.",
+      "time": "5 min",
+      "steps": [
+        "The send test: open a text and type bkl to check your booking link pops up. Send your shop contact card to yourself and tap the number and address on it. Send your hello video to yourself and play it once.",
+        "The find test: open your locked Shop papers note with your code and check both photos are clear. Look at your home screen and check today's jobs widget shows the right times.",
+        "The look test: search your shop name in maps and read the hours for Monday. Fix the one thing that failed tonight, and leave the rest alone."
+      ],
+      "win": "A Monday where your booking link types itself, your shop papers sit locked in one note, your day shows on your home screen, your hours online are true, and a new customer gets a real face in one tap.",
+      "post": "*5-minute mission, Sunday. Boss level.*\n\nThis week you made three letters type your booking link, locked your key shop papers in one phone note, put today's jobs on your home screen, fixed your shop hours in maps, saved one hello video for new customers, and made one shop contact card you can text in one tap. Tonight, test it all in one clean pass.\n\nThe check: type bkl in a text and see your link pop up. Open your locked Shop papers note. Glance at your home screen widget. Search your shop in maps and read Monday's hours. Send yourself your hello video and your shop contact card.\n\nFix the one thing that failed. Leave the rest alone. Five minutes, and Monday is ready to launch.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nRun the launch check tonight, message me directly what it found."
+    }
+  ]
 };
