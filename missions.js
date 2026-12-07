@@ -11,90 +11,90 @@
    Never call readers "agents" in copy. */
 
 const MISSION_WEEKS = {
-  "2026-11-30": [
+  "2026-12-07": [
     {
-      "title": "Type three letters, get your full booking link",
-      "tagline": "You hunt for your booking link in old texts every time someone asks. Make a short code on your keyboard, type three letters, and the full link shows up.",
+      "title": "Let your phone reply while you drive",
+      "tagline": "You drive to a job and three texts land. You want to grab the phone, and you know you should not. Your phone can send a safe auto reply while you drive.",
       "time": "5 min",
       "steps": [
-        "Copy your booking link from your booking page or from the last text where you sent it. Check it opens the right page once.",
-        "iPhone: open Settings, tap General, tap Keyboard, tap Text Replacement, tap the plus, paste the link as the phrase, and set the shortcut as bkl. Android: open Settings, search for Personal dictionary or Text shortcuts in your keyboard settings, and add the same link with the shortcut bkl.",
-        "Open any text, type bkl, and tap the link that pops up. Send that test text to yourself and tap the link to be sure it works."
+        "iPhone: open Settings, tap Focus, tap Driving, and turn on While Driving. Android: open Settings, search for Driving mode or Routines, and turn on the drive rule for your car Bluetooth or for motion.",
+        "Set the auto reply text to one plain line: Driving now, I will text back when I stop. For jobs, call the shop line. Pick who gets it: all contacts is the safe pick.",
+        "Turn it on for one short drive today, have a friend text you on that drive, and check the auto reply sent on its own when you park."
       ],
-      "win": "The first time you type three letters and your full booking link is ready to send, with no hunt through old texts.",
-      "post": "*5-minute mission, Monday.*\n\nSomeone asks how to book. You know the link is in some old text, so you scroll and scroll while they wait. Half the time you give up and just say call me.\n\nThe fix: make three letters type the whole link for you.\n\nCopy your booking link and check it opens right. On iPhone, open Settings, tap General, tap Keyboard, tap Text Replacement, tap the plus, paste the link, and set the shortcut as bkl. On Android, add the same link in your keyboard text shortcuts as bkl. Now open a text, type bkl, and tap the link that pops up.\n\nThree letters, whole link, sent in seconds.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first drive where a customer gets a clear reply in seconds, your hands stay on the wheel, and the job is still warm when you park.",
+      "post": "*5-minute mission, Monday.*\n\nYou are driving to a job. Your phone buzzes three times. You look down, you drift a bit, and by the time you park the customer has called the next shop.\n\nThe fix: let your phone send one safe reply while you drive.\n\nOn iPhone, open Settings, tap Focus, tap Driving, and turn on While Driving. On Android, turn on Driving mode in Settings. Set the reply to: Driving now, I will text back when I stop. For jobs, call the shop line. Set it for all contacts, then test it on one short drive with a friend texting you.\n\nSafe drive, fast reply, no lost job.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Lock your key shop papers in one phone note",
-      "tagline": "Your license, your lease page, and your tax ID sit in three places, and none of them is your phone when you need one fast. One locked note keeps them safe in one spot.",
+      "title": "Snap a card, save the contact",
+      "tagline": "Business cards pile up in your truck and wallet, then vanish when you need the number. Your phone camera can turn one card into a saved contact in one snap.",
       "time": "5 min",
       "steps": [
-        "Open your Notes app and make a new note named Shop papers. Take a clear photo of your main license and your tax ID page and add both to that note, one photo per page.",
-        "Lock the note. iPhone: tap the three dots in the note and tap Lock. Android: use your notes app lock or move the photos to the locked folder your phone offers. Use the same code you use for your phone, so you do not forget it.",
-        "Open the locked note once with your code to test it, then close it. Next time a bank, a landlord, or a new supplier asks for a paper, you open one note and send the photo."
+        "Take one card from your wallet or truck. Lay it flat in good light. iPhone: open Contacts, tap the plus, tap Scan Business Card if shown, or open Camera and hold it over the card and tap the text button that pops up. Android: open Contacts, tap Add, and use the scan or camera choice your phone shows.",
+        "Check each line the phone read: name, phone, and email. Fix the one line it read wrong. Wrong digits are the top fail, so read the phone line out loud once.",
+        "Save it, then call or text that contact from the saved card to test it. Do just this one card tonight. One card a day clears the pile in a week."
       ],
-      "win": "The first time someone asks for a shop paper and you send it from one locked note in under a minute, instead of driving back to look for it.",
-      "post": "*5-minute mission, Tuesday.*\n\nA bank asks for your license. A landlord asks for your tax page. The papers are at the shop, at home, or in a drawer you can not name. The whole day stalls for one photo.\n\nThe fix: keep your key shop papers in one locked note on your phone.\n\nOpen Notes and make a note named Shop papers. Add a clear photo of your main license and your tax ID page, one photo per page. Lock the note with the same code you use for your phone. Open it once to test the lock, then close it.\n\nOne note, locked safe, ready the day someone asks.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first time you need a number from a card you got weeks ago and it is right there in your contacts, not lost in the truck.",
+      "post": "*5-minute mission, Tuesday.*\n\nSomeone hands you a card. It goes in your wallet, then the truck, then nowhere. Two weeks later you need that number and the card is gone.\n\nThe fix: snap the card and save it as a contact right then.\n\nLay the card flat in good light. Open Contacts on your phone and use the scan or camera choice to read the card. Check the name, phone, and email line by line, fix the one line it read wrong, and save it. Test it with one call or text.\n\nOne snap, saved for good, no pile of lost cards.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Put today's jobs on your home screen",
-      "tagline": "You open your calendar app five times a day just to see what is next. A home screen widget shows today's jobs at a glance, with no app to open.",
+      "title": "Your 7 am briefing plays itself",
+      "tagline": "You start the day blind, then get hit by the first job, the weather, and a late start all at once. One morning routine on your phone can read your day out loud while you get ready.",
       "time": "5 min",
       "steps": [
-        "Press and hold an empty spot on your home screen until the icons shake or the Widgets choice shows up. Tap Widgets and find the Calendar widget.",
-        "Pick the widget that shows today's list, not the full month view. Place it on your first home screen, near the top, where your eyes land first.",
-        "Check it shows today's jobs with times. If a job is missing, open that job in your calendar and fix its date once. From now on, one glance shows your day."
+        "iPhone: open Shortcuts, tap Automation, tap the plus, pick Time of Day at 7 am, and add actions to speak today's calendar events and the weather. Android: open your Clock or Google app routines, set a 7 am routine that reads your calendar and the weather out loud.",
+        "Keep it short: weather, first job time, and how many jobs today. Cut any step that talks too long. A briefing you hate will get turned off in two days.",
+        "Set your phone where you can hear it while you get ready, and let it play once tomorrow. Fix the one part that was wrong or too long that same night."
       ],
-      "win": "The first morning you see your whole day on your home screen with one glance, and never open the calendar app just to check what is next.",
-      "post": "*5-minute mission, Wednesday.*\n\nYou open your calendar app again and again all day. What is next. What time. Where. Each check takes a minute and breaks your flow on the job you are on.\n\nThe fix: put today's jobs right on your home screen.\n\nPress and hold an empty spot on your home screen, tap Widgets, and add the Calendar widget that shows today's list. Put it at the top of your first screen. Check it shows today's jobs with times, and fix the date on any job that is missing.\n\nNow your day is one glance, no app, no taps.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first morning you hear your whole day while you tie your shoes, and walk out knowing the weather, the first job, and the plan.",
+      "post": "*5-minute mission, Wednesday.*\n\nYou wake up and the day hits you all at once. Rain you did not plan for. A first job that starts in 20 minutes. No clue what else is booked.\n\nThe fix: make your phone read your day out loud at 7 am.\n\nOn iPhone, open Shortcuts, tap Automation, set a 7 am run, and add steps to speak today's calendar and the weather. On Android, set a 7 am routine in your Clock or Google app that does the same. Keep it short: weather, first job time, job count for the day.\n\nHear the day before the day hits you.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Fix your shop hours where customers look first",
-      "tagline": "Your real hours changed, but the hours on Google and Apple Maps did not. Customers show up to a locked door and think you closed for good.",
+      "title": "Two lock screen buttons that save taps all day",
+      "tagline": "You unlock your phone 20 times a day just to open the same two things. Put your top two work tools right on your lock screen and tap them with no unlock hunt.",
       "time": "5 min",
       "steps": [
-        "Search your shop name in Google Maps and in Apple Maps, the way a new customer would. Read the hours each one shows, day by day.",
-        "If a day is wrong, open your Google Business listing or your Apple Maps listing from the result and edit that day to your real hours. Start with today and the weekend, the days most people check.",
-        "Save the change, then search your shop name one more time and read the hours again. Take a screenshot of the right hours so you have proof of what it should say."
+        "Pick your top two: for most shops that is the camera for job photos and your texts or calls list. Pick the two you open most on a work day, not the fun ones.",
+        "iPhone: press and hold your lock screen, tap Customize, tap the lock screen, and add or swap the two buttons or widgets for your picks. Android: open Settings, search for Lock screen shortcuts, and set the left and right shortcuts to your two picks.",
+        "Lock your phone and tap each new button once to test it. If one opens the wrong thing, swap it now while the steps are fresh in your head."
       ],
-      "win": "The first time a new customer says they found you by your hours online, and the hours they saw were the true ones.",
-      "post": "*5-minute mission, Thursday.*\n\nYour hours changed weeks ago. The sign on your door is right. But Google and Apple Maps still show the old hours, so a new customer drives over, finds a locked door, and never comes back.\n\nThe fix: check and fix your hours where customers look first.\n\nSearch your shop name in Google Maps and Apple Maps, like a new customer. Read the hours day by day. If a day is wrong, open your listing from that result and fix it, starting with today and the weekend. Save it, search again, and check the new hours show up.\n\nFive minutes now saves a lost customer later.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first full work day where your two most used tools are one tap from the lock screen, with no unlock and no hunt through apps.",
+      "post": "*5-minute mission, Thursday.*\n\nYou unlock your phone, swipe, hunt for the app, lose 30 seconds. Then you do it 20 more times that day for the same two tools.\n\nThe fix: put your top two work tools right on your lock screen.\n\nPick the two you open most, for most shops that is the camera and texts. On iPhone, press and hold the lock screen, tap Customize, and set the buttons or widgets to your picks. On Android, set the lock screen shortcuts in Settings. Lock the phone and test each one.\n\nTwo tools, one tap each, all day long.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Save one short hello video for new customers",
-      "tagline": "A new customer texts and gets a cold short reply, so they are not sure you are real or friendly. One short hello video, saved once, makes every first reply warm.",
+      "title": "Free up space before your camera says full",
+      "tagline": "You go to snap a job photo and your phone says storage full. The shot is lost and the moment is gone. A quick clean tonight keeps your camera ready.",
       "time": "5 min",
       "steps": [
-        "Stand in your shop in good light, hold your phone at eye level, and record 20 to 30 seconds: your name, your shop name, what you do best, and one line that says thanks for reaching out, I will take good care of you.",
-        "Watch it once. If you can hear your words clear and see your face well, keep it. If not, record it one more time and keep the better one. Do not do more than two takes.",
-        "Save that video to a favorites album named Hello video. Send it to yourself once to test it. Next time a new customer texts, send that video first, then your normal reply."
+        "Open Settings and check your storage page. Look at the top one or two things eating space. For most owners that is old videos and app caches, not your job photos.",
+        "First make sure your photos back up to your cloud account, check the backup line says it is on and done. Then delete the big old videos you no longer need and clear the cache or offload the one app you never use.",
+        "Open your camera and take one test photo of the shop. Check it saves with no warning. That test shot is your proof the camera is ready for the next job."
       ],
-      "win": "The first time a new customer replies that it was nice to see your face, before they have even walked in.",
-      "post": "*5-minute mission, Friday.*\n\nA new customer texts your shop. They get back a short cold line of text. They can not tell if you are real, if you are kind, or if you even want the work. So they text the next shop too.\n\nThe fix: save one short hello video, once, and send it to every new customer.\n\nStand in your shop in good light and record 20 to 30 seconds. Say your name, your shop name, what you do best, and thanks for reaching out. Watch it once, keep the best of two takes, and save it in a favorites album named Hello video. Send it to yourself to test it.\n\nNext new text, send the video first. A real face beats a cold line.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first job photo you take with no storage warning, right at the moment you need it, with no lost shot.",
+      "post": "*5-minute mission, Friday.*\n\nYou finish a job, pull out your phone for the photo, and it says storage full. No photo, no proof of the work, no shot to send the customer.\n\nThe fix: free up space tonight, before that moment comes.\n\nOpen Settings and check the storage page. Make sure your photos back up to the cloud first and the backup says done. Then delete the big old videos you do not need and clear the one app you never use. Take one test photo to prove the camera saves clean.\n\nFive minutes tonight saves the shot that sells the next job.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "One shop contact card you can text in one tap",
-      "tagline": "You type your shop name, number, and address in bits across three texts. One saved contact card sends all of it clean in one tap.",
+      "title": "Set a price watch on your top supply",
+      "tagline": "You buy the same key supply each month and pay what it costs that day. A price watch on that one item tells you when the price drops, so you buy smart.",
       "time": "5 min",
       "steps": [
-        "Open Contacts and make a new contact for your shop: shop name, the shop phone number customers should call, the full shop address, and your booking or shop web link in the web field.",
-        "Check each line once, call the number from the card to be sure it rings the right phone, and tap the address to be sure maps opens the right place.",
-        "Open a text, tap the plus or attach choice, pick Contact, and send that shop card to yourself. Now it sits in your texts, ready to forward to any customer in one tap."
+        "Pick the one supply you buy most or that costs the most each month. One item only tonight. Write down what you paid last time, so you know a real drop when you see one.",
+        "Open the store app or site where you buy it, search the exact item, and tap the heart, save, or price alert choice on that item page. Turn on alerts for that saved item if the app asks.",
+        "Take a screenshot of today's price and save it next to your last paid price. When an alert lands, check it against those two numbers before you buy, not on feel."
       ],
-      "win": "The first time a customer saves your whole shop card from one text, with the right number and the right address, and no digit typed wrong.",
-      "post": "*5-minute mission, Saturday.*\n\nSomeone asks for your number and address. You send the number in one text, the address in the next, and you type one digit wrong. They call the wrong place or drive to the wrong street.\n\nThe fix: one shop contact card you can text in one tap.\n\nOpen Contacts and make a contact for your shop with the name, the right phone number, the full address, and your shop link. Test it: call the number from the card and tap the address to check maps. Then send that card to yourself in a text so it is ready to forward.\n\nOne tap, all of it, right every time.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first alert that shows a real drop on the supply you buy most, and you stock up at the low price instead of the high one.",
+      "post": "*5-minute mission, Saturday.*\n\nYou buy the same key supply every month. Some months it is cheap, some months it is high, and you pay the high price because you need it that day.\n\nThe fix: set a price watch on that one item.\n\nPick the supply you buy most. Write down what you paid last time. Open the store app where you buy it, find the exact item, and tap save or price alert on that page. Screenshot today's price so you can tell a real drop from a fake one.\n\nBuy at the drop, not at the panic price.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "The Sunday launch check",
-      "tagline": "The weekly boss mission. Five minutes to test every small setup from this week, so Monday starts with your link, your papers, your day, and your face all ready in one tap each.",
+      "title": "The Sunday ready check",
+      "tagline": "The weekly boss mission. Five minutes to test the drive reply, the saved card, the morning briefing, the lock screen, your camera space, and your price watch, so Monday starts ready.",
       "time": "5 min",
       "steps": [
-        "The send test: open a text and type bkl to check your booking link pops up. Send your shop contact card to yourself and tap the number and address on it. Send your hello video to yourself and play it once.",
-        "The find test: open your locked Shop papers note with your code and check both photos are clear. Look at your home screen and check today's jobs widget shows the right times.",
-        "The look test: search your shop name in maps and read the hours for Monday. Fix the one thing that failed tonight, and leave the rest alone."
+        "The phone test: lock your phone and tap both lock screen buttons. Turn on your drive reply and check the reply text is still right. Open the contact you saved from a card and check the phone line digit by digit.",
+        "The morning test: open your 7 am briefing and play it once now. Hear if it reads the weather and Monday's first job right. Fix the one line that is wrong.",
+        "The ready test: take one camera test photo to prove space is free, then open your price watch item and check today's price against the price you paid last. Note the one fix you made tonight."
       ],
-      "win": "A Monday where your booking link types itself, your shop papers sit locked in one note, your day shows on your home screen, your hours online are true, and a new customer gets a real face in one tap.",
-      "post": "*5-minute mission, Sunday. Boss level.*\n\nThis week you made three letters type your booking link, locked your key shop papers in one phone note, put today's jobs on your home screen, fixed your shop hours in maps, saved one hello video for new customers, and made one shop contact card you can text in one tap. Tonight, test it all in one clean pass.\n\nThe check: type bkl in a text and see your link pop up. Open your locked Shop papers note. Glance at your home screen widget. Search your shop in maps and read Monday's hours. Send yourself your hello video and your shop contact card.\n\nFix the one thing that failed. Leave the rest alone. Five minutes, and Monday is ready to launch.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nRun the launch check tonight, message me directly what it found."
+      "win": "A Monday where your phone replies while you drive, your contacts grow one card at a time, your day reads itself at 7 am, your top tools sit on your lock screen, your camera never says full, and your top supply is on watch.",
+      "post": "*5-minute mission, Sunday. Boss level.*\n\nThis week you set your phone to reply while you drive, snapped a card into a saved contact, built a 7 am briefing that reads your day, put your top two tools on your lock screen, freed space so your camera never says full, and set a price watch on your top supply. Tonight, test it all in one clean pass.\n\nThe check: tap both lock screen buttons. Read your drive reply text. Check the saved card contact digit by digit. Play your 7 am briefing once. Take one test photo. Open your price watch and note today's price.\n\nFix the one thing that failed. Leave the rest alone. Five minutes, and Monday starts ready.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nRun the ready check tonight, message me directly what it found."
     }
   ]
 };
