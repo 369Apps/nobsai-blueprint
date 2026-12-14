@@ -11,90 +11,90 @@
    Never call readers "agents" in copy. */
 
 const MISSION_WEEKS = {
-  "2026-12-07": [
+  "2026-12-14": [
     {
-      "title": "Let your phone reply while you drive",
-      "tagline": "You drive to a job and three texts land. You want to grab the phone, and you know you should not. Your phone can send a safe auto reply while you drive.",
+      "title": "Read your missed calls as text",
+      "tagline": "You miss a call on a job, then you have to stop and listen to a long voice mail to get one phone number. Your phone can turn that voice mail into text you can read in seconds.",
       "time": "5 min",
       "steps": [
-        "iPhone: open Settings, tap Focus, tap Driving, and turn on While Driving. Android: open Settings, search for Driving mode or Routines, and turn on the drive rule for your car Bluetooth or for motion.",
-        "Set the auto reply text to one plain line: Driving now, I will text back when I stop. For jobs, call the shop line. Pick who gets it: all contacts is the safe pick.",
-        "Turn it on for one short drive today, have a friend text you on that drive, and check the auto reply sent on its own when you park."
+        "Open your Phone app and look for Voice mail, then its settings. iPhone: open Settings, tap Phone, and check Visual Voicemail is on with your carrier. Android: open the Phone app, tap the three dots, tap Settings, tap Voicemail, and turn on visual voicemail or transcription if your phone shows it.",
+        "If your carrier app is the one that holds your voice mail, open that app instead and turn on voice mail to text or transcription in its settings. One place only, the place your voice mail lives.",
+        "Call your own number from a second phone or ask a friend to leave a short test voice mail with a name and a number. Wait one minute, then read the text version and check the number is right."
       ],
-      "win": "The first drive where a customer gets a clear reply in seconds, your hands stay on the wheel, and the job is still warm when you park.",
-      "post": "*5-minute mission, Monday.*\n\nYou are driving to a job. Your phone buzzes three times. You look down, you drift a bit, and by the time you park the customer has called the next shop.\n\nThe fix: let your phone send one safe reply while you drive.\n\nOn iPhone, open Settings, tap Focus, tap Driving, and turn on While Driving. On Android, turn on Driving mode in Settings. Set the reply to: Driving now, I will text back when I stop. For jobs, call the shop line. Set it for all contacts, then test it on one short drive with a friend texting you.\n\nSafe drive, fast reply, no lost job.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first missed call you read as text in ten seconds, with the name and number clear, and no stop to listen to a long message.",
+      "post": "*5-minute mission, Monday.*\n\nYou are on a job. A call comes in, you miss it, and now a long voice mail holds the one number you need. You have to stop work just to listen.\n\nThe fix: turn your voice mail into text you can read.\n\nOpen your Phone app and check the voicemail settings. On iPhone, check Visual Voicemail is on in Settings under Phone. On Android, open Phone settings, tap Voicemail, and turn on visual voicemail or transcription if it shows. If your carrier app holds your voice mail, turn on voice mail to text in that app. Then leave yourself a short test voice mail and read the text back.\n\nRead the call, skip the long listen.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Snap a card, save the contact",
-      "tagline": "Business cards pile up in your truck and wallet, then vanish when you need the number. Your phone camera can turn one card into a saved contact in one snap.",
+      "title": "Block spam calls before they ring",
+      "tagline": "Spam calls ring all day and pull you off real work. Your phone has a filter that can send most of them away before your phone even rings.",
       "time": "5 min",
       "steps": [
-        "Take one card from your wallet or truck. Lay it flat in good light. iPhone: open Contacts, tap the plus, tap Scan Business Card if shown, or open Camera and hold it over the card and tap the text button that pops up. Android: open Contacts, tap Add, and use the scan or camera choice your phone shows.",
-        "Check each line the phone read: name, phone, and email. Fix the one line it read wrong. Wrong digits are the top fail, so read the phone line out loud once.",
-        "Save it, then call or text that contact from the saved card to test it. Do just this one card tonight. One card a day clears the pile in a week."
+        "Android: open the Phone app, tap the three dots, tap Settings, tap Caller ID and spam, and turn on See caller and spam ID and Filter spam calls. iPhone: open Settings, tap Phone, and turn on Silence Unknown Callers only if most of your real customers are saved in your contacts.",
+        "Save your top ten real customers in your contacts now if they are not saved yet. The filter is safe when real callers have names and spam callers do not.",
+        "Ask a friend who is not saved yet to call you once and see where the call lands. If the test feels too strict for your shop, turn off the strict part and keep the spam ID part on."
       ],
-      "win": "The first time you need a number from a card you got weeks ago and it is right there in your contacts, not lost in the truck.",
-      "post": "*5-minute mission, Tuesday.*\n\nSomeone hands you a card. It goes in your wallet, then the truck, then nowhere. Two weeks later you need that number and the card is gone.\n\nThe fix: snap the card and save it as a contact right then.\n\nLay the card flat in good light. Open Contacts on your phone and use the scan or camera choice to read the card. Check the name, phone, and email line by line, fix the one line it read wrong, and save it. Test it with one call or text.\n\nOne snap, saved for good, no pile of lost cards.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first quiet day where spam calls stop ringing through, and real customers still get right to you.",
+      "post": "*5-minute mission, Tuesday.*\n\nYour phone rings. You stop work, wipe your hands, pick up, and it is a spam call about a loan you never asked for. Then it rings again.\n\nThe fix: turn on the spam filter that is already in your phone.\n\nOn Android, open the Phone app, tap Settings, tap Caller ID and spam, and turn on the spam ID and the spam filter. On iPhone, open Settings, tap Phone, and use Silence Unknown Callers only if your real customers are saved in your contacts. Save your top ten customers first, then test it with one call from a friend.\n\nLess ring, more real work.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Your 7 am briefing plays itself",
-      "tagline": "You start the day blind, then get hit by the first job, the weather, and a late start all at once. One morning routine on your phone can read your day out loud while you get ready.",
+      "title": "Translate a customer message in one tap",
+      "tagline": "A customer writes in a language you do not read well, and the job stalls while you guess. Your phone can turn that message into plain words you can read, right on the spot.",
       "time": "5 min",
       "steps": [
-        "iPhone: open Shortcuts, tap Automation, tap the plus, pick Time of Day at 7 am, and add actions to speak today's calendar events and the weather. Android: open your Clock or Google app routines, set a 7 am routine that reads your calendar and the weather out loud.",
-        "Keep it short: weather, first job time, and how many jobs today. Cut any step that talks too long. A briefing you hate will get turned off in two days.",
-        "Set your phone where you can hear it while you get ready, and let it play once tomorrow. Fix the one part that was wrong or too long that same night."
+        "Open the free Google Translate app, or install it if you do not have it. Set side one to Detect language and side two to the language you read best. That one set up is the whole job.",
+        "Copy one real customer message you got this week, paste it in, and read the plain version. Check names, numbers, and times with care, as those are the parts that matter most for a job.",
+        "Use the camera choice in the same app on one sign, label, or paper form to test it. Keep the app on your home screen this week so the next message takes one tap, not a long stall."
       ],
-      "win": "The first morning you hear your whole day while you tie your shoes, and walk out knowing the weather, the first job, and the plan.",
-      "post": "*5-minute mission, Wednesday.*\n\nYou wake up and the day hits you all at once. Rain you did not plan for. A first job that starts in 20 minutes. No clue what else is booked.\n\nThe fix: make your phone read your day out loud at 7 am.\n\nOn iPhone, open Shortcuts, tap Automation, set a 7 am run, and add steps to speak today's calendar and the weather. On Android, set a 7 am routine in your Clock or Google app that does the same. Keep it short: weather, first job time, job count for the day.\n\nHear the day before the day hits you.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first customer message you read clear in seconds, in your own words, with the job moving again instead of stuck.",
+      "post": "*5-minute mission, Wednesday.*\n\nA customer sends a long message. You can tell it is about a job, but you can not read it well, so you wait, you guess, and the job sits still.\n\nThe fix: let your phone translate that message in one tap.\n\nOpen the free Google Translate app. Set one side to Detect language and the other side to the language you read best. Copy the customer message, paste it in, and read the plain version. Check names, numbers, and times with care. Test the camera choice on one sign or paper form too, and keep the app on your home screen.\n\nOne tap, clear words, job moving again.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Two lock screen buttons that save taps all day",
-      "tagline": "You unlock your phone 20 times a day just to open the same two things. Put your top two work tools right on your lock screen and tap them with no unlock hunt.",
+      "title": "Let your phone fill in your sign in codes",
+      "tagline": "A code lands by text, you switch apps to read it, then you switch back and type it wrong. Your phone can fill that code in for you with one tap.",
       "time": "5 min",
       "steps": [
-        "Pick your top two: for most shops that is the camera for job photos and your texts or calls list. Pick the two you open most on a work day, not the fun ones.",
-        "iPhone: press and hold your lock screen, tap Customize, tap the lock screen, and add or swap the two buttons or widgets for your picks. Android: open Settings, search for Lock screen shortcuts, and set the left and right shortcuts to your two picks.",
-        "Lock your phone and tap each new button once to test it. If one opens the wrong thing, swap it now while the steps are fresh in your head."
+        "iPhone: open Settings, tap General, tap AutoFill and Passwords, and turn on AutoFill Passwords and Passkeys and the choice to fill codes from texts. Android: open Settings, search for Autofill, open your autofill service, and turn on the choice to fill sign in codes from texts if your phone shows it.",
+        "On Android, if your Messages app shows an auto delete choice for one time codes after a day, turn that on too. Old codes pile up and hide the new one.",
+        "Sign in to one safe app or site that sends a text code. When the code lands, tap the code your phone shows above the keyboard and check it fills the box right. Do not type it by hand for this test."
       ],
-      "win": "The first full work day where your two most used tools are one tap from the lock screen, with no unlock and no hunt through apps.",
-      "post": "*5-minute mission, Thursday.*\n\nYou unlock your phone, swipe, hunt for the app, lose 30 seconds. Then you do it 20 more times that day for the same two tools.\n\nThe fix: put your top two work tools right on your lock screen.\n\nPick the two you open most, for most shops that is the camera and texts. On iPhone, press and hold the lock screen, tap Customize, and set the buttons or widgets to your picks. On Android, set the lock screen shortcuts in Settings. Lock the phone and test each one.\n\nTwo tools, one tap each, all day long.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first sign in where the code fills itself with one tap, no app switch, no wrong digit, no start over.",
+      "post": "*5-minute mission, Thursday.*\n\nYou try to sign in. The app sends a code by text. You switch apps, read the code, switch back, type it wrong, and start all over.\n\nThe fix: let your phone fill in the code for you.\n\nOn iPhone, open Settings, tap General, tap AutoFill and Passwords, and turn on autofill for passwords and for codes from texts. On Android, open Settings, search for Autofill, and turn on code fill in your autofill service if it shows. Then sign in to one safe app, and when the code lands, tap the code shown above your keyboard.\n\nOne tap, code filled, you are in.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Free up space before your camera says full",
-      "tagline": "You go to snap a job photo and your phone says storage full. The shot is lost and the moment is gone. A quick clean tonight keeps your camera ready.",
+      "title": "Save where you parked in one tap",
+      "tagline": "You park at a big lot for a job or a store run, then walk in circles at the end looking for your truck. Your maps app can save that spot the second you park.",
       "time": "5 min",
       "steps": [
-        "Open Settings and check your storage page. Look at the top one or two things eating space. For most owners that is old videos and app caches, not your job photos.",
-        "First make sure your photos back up to your cloud account, check the backup line says it is on and done. Then delete the big old videos you no longer need and clear the cache or offload the one app you never use.",
-        "Open your camera and take one test photo of the shop. Check it saves with no warning. That test shot is your proof the camera is ready for the next job."
+        "Open your maps app where you park next. Google Maps: tap the blue dot that shows where you are, then tap Save your parking. Apple Maps: tap your spot or drop a pin, then mark it as your parked car spot if your phone shows that choice.",
+        "Add one short note to the saved spot, like the floor, the row, or the door you went in. One short note saves the most time at the end of the day.",
+        "Walk a short way off, then tap the saved spot and follow the walk back steps to your truck. One test now means no hunt on the day you are tired and in a rush."
       ],
-      "win": "The first job photo you take with no storage warning, right at the moment you need it, with no lost shot.",
-      "post": "*5-minute mission, Friday.*\n\nYou finish a job, pull out your phone for the photo, and it says storage full. No photo, no proof of the work, no shot to send the customer.\n\nThe fix: free up space tonight, before that moment comes.\n\nOpen Settings and check the storage page. Make sure your photos back up to the cloud first and the backup says done. Then delete the big old videos you do not need and clear the one app you never use. Take one test photo to prove the camera saves clean.\n\nFive minutes tonight saves the shot that sells the next job.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first big lot day where you walk straight back to your truck, tools in hand, with no circle and no hunt.",
+      "post": "*5-minute mission, Friday.*\n\nYou park in a big lot, rush in to the job or the store, and at the end you stand there with your tools, walking in circles, looking for your truck.\n\nThe fix: save your parking spot the second you park.\n\nOpen your maps app. In Google Maps, tap the blue dot for where you are, then tap Save your parking. In Apple Maps, mark your spot as your parked car. Add one short note, the floor or the row or the door you used. Then test the walk back steps once.\n\nPark, save, walk straight back. No hunt.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "Set a price watch on your top supply",
-      "tagline": "You buy the same key supply each month and pay what it costs that day. A price watch on that one item tells you when the price drops, so you buy smart.",
+      "title": "Keep shop logins in your phone vault",
+      "tagline": "Shop logins live on sticky notes and in your head, so each sign in is a reset hunt. Your phone has a free vault that saves them and fills them in for you.",
       "time": "5 min",
       "steps": [
-        "Pick the one supply you buy most or that costs the most each month. One item only tonight. Write down what you paid last time, so you know a real drop when you see one.",
-        "Open the store app or site where you buy it, search the exact item, and tap the heart, save, or price alert choice on that item page. Turn on alerts for that saved item if the app asks.",
-        "Take a screenshot of today's price and save it next to your last paid price. When an alert lands, check it against those two numbers before you buy, not on feel."
+        "Open the password vault that came with your phone. iPhone: open the Passwords app. Android: open Settings, search for Password manager, and open the one tied to your main account. Check it asks for your face, finger, or phone code to open. If it does not, stop and turn that lock on first.",
+        "Add just one shop login tonight, the one you use most. Type the site name, your user name, and your password with care, then save it. One login only, done right, beats ten done fast.",
+        "Sign out of that one site, then sign back in and let the vault fill it for you. If the fill works, that login is off the sticky note for good. Add one more each night this week."
       ],
-      "win": "The first alert that shows a real drop on the supply you buy most, and you stock up at the low price instead of the high one.",
-      "post": "*5-minute mission, Saturday.*\n\nYou buy the same key supply every month. Some months it is cheap, some months it is high, and you pay the high price because you need it that day.\n\nThe fix: set a price watch on that one item.\n\nPick the supply you buy most. Write down what you paid last time. Open the store app where you buy it, find the exact item, and tap save or price alert on that page. Screenshot today's price so you can tell a real drop from a fake one.\n\nBuy at the drop, not at the panic price.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
+      "win": "The first sign in where your vault fills your shop login in seconds, with no sticky note, no reset link, and no wait.",
+      "post": "*5-minute mission, Saturday.*\n\nYou need to sign in to a shop site. The password is on a sticky note, or in a text, or just gone. So you hit reset and wait, again.\n\nThe fix: put that login in the free password vault that came with your phone.\n\nOn iPhone, open the Passwords app. On Android, open Settings, search for Password manager, and open the one tied to your main account. Check it needs your face, finger, or phone code to open. Add just your top shop login, then sign out and let the vault fill it back in.\n\nOne login saved tonight, no reset hunt from now on.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nSet it up today, message me directly how it goes."
     },
     {
-      "title": "The Sunday ready check",
-      "tagline": "The weekly boss mission. Five minutes to test the drive reply, the saved card, the morning briefing, the lock screen, your camera space, and your price watch, so Monday starts ready.",
+      "title": "The Sunday safe and set check",
+      "tagline": "The weekly boss mission. Five minutes to test your voice mail text, spam filter, translate app, code fill, parking save, and login vault, so Monday starts safe and set.",
       "time": "5 min",
       "steps": [
-        "The phone test: lock your phone and tap both lock screen buttons. Turn on your drive reply and check the reply text is still right. Open the contact you saved from a card and check the phone line digit by digit.",
-        "The morning test: open your 7 am briefing and play it once now. Hear if it reads the weather and Monday's first job right. Fix the one line that is wrong.",
-        "The ready test: take one camera test photo to prove space is free, then open your price watch item and check today's price against the price you paid last. Note the one fix you made tonight."
+        "The safe test: read your last voice mail as text and check the number in it. Open your spam filter settings and check they are still on. Open your password vault and check it still asks for your face, finger, or code.",
+        "The set test: paste one short line into your translate app and read it back clear. Sign in to one safe app and let the code fill itself. Open your maps app and check your last saved parking spot is still there.",
+        "Fix the one thing that failed tonight and leave the rest alone. Write down the one fix you made, so next Sunday you can check if it held."
       ],
-      "win": "A Monday where your phone replies while you drive, your contacts grow one card at a time, your day reads itself at 7 am, your top tools sit on your lock screen, your camera never says full, and your top supply is on watch.",
-      "post": "*5-minute mission, Sunday. Boss level.*\n\nThis week you set your phone to reply while you drive, snapped a card into a saved contact, built a 7 am briefing that reads your day, put your top two tools on your lock screen, freed space so your camera never says full, and set a price watch on your top supply. Tonight, test it all in one clean pass.\n\nThe check: tap both lock screen buttons. Read your drive reply text. Check the saved card contact digit by digit. Play your 7 am briefing once. Take one test photo. Open your price watch and note today's price.\n\nFix the one thing that failed. Leave the rest alone. Five minutes, and Monday starts ready.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nRun the ready check tonight, message me directly what it found."
+      "win": "A Monday where missed calls read as text, spam stays quiet, customer words read clear, codes fill on their own, your truck spot is saved, and your shop logins sit safe in your vault.",
+      "post": "*5-minute mission, Sunday. Boss level.*\n\nThis week you turned voice mail into text, blocked spam calls, set up one tap translate, let your phone fill in sign in codes, saved your parking spot, and put a shop login in your phone vault. Tonight, test it all in one clean pass.\n\nThe check: read your last voice mail as text. Check your spam filter is still on. Paste one line into translate and read it clear. Let one sign in code fill itself. Check your saved parking spot. Open your vault and check it asks for your face, finger, or code.\n\nFix the one thing that failed. Leave the rest alone. Five minutes, and Monday starts safe and set.\n\nUse it in your business, or set it up for a client. Same 5 minutes either way.\n\nFree resource, the full setup: https://blueprint.nobsai.com?ref=NB-SHARE\n\nRun the safe and set check tonight, message me directly what it found."
     }
   ]
 };
